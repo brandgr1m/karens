@@ -56,7 +56,7 @@ export default function WhatdoWeDo(props) {
             <a
               style={{ textDecoration: "none", marginBottom: 10 }}
               target="_blank"
-              href="https://github.com/tarmacjupiter/karens"
+              href="https://github.com/brandgr1m/karens"
             >
               <Button variant="contained">GitHub</Button>
             </a>
